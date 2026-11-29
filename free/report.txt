@@ -1,10 +1,10 @@
-Chaînes : 829
+Chaînes : 830
   Français · Généralistes : 106
   Français · Info : 65
   Français · Sport : 9
   Français · Films & séries : 50
   Français · Jeunesse : 23
-  Français · Découverte : 27
+  Français · Découverte : 28
   Français · Divertissement : 50
   Français · Musique : 40
   Français · Religion : 39

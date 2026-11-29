@@ -355,7 +355,7 @@ https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
 #EXTINF:-1 group-title="Français · Sport" tvg-logo="https://i.imgur.com/t35zhM9.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",L'Equipe
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 group-title="Français · Sport" tvg-logo="https://i.imgur.com/2ByDyzL.png" backup-urls="https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8|https://streams2.sofast.tv/vglive-sk-231198/index.m3u8",Nautical Channel
+#EXTINF:-1 group-title="Français · Sport" tvg-logo="https://i.imgur.com/2ByDyzL.png" backup-urls="https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8|https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8|https://streams2.sofast.tv/vglive-sk-231198/index.m3u8",Nautical Channel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
 #EXTINF:-1 group-title="Français · Sport" tvg-logo="https://i.imgur.com/FabFP5A.png" backup-urls="http://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8|https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8|https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_hd/index.m3u8",Trace Sport Stars (Australia)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
@@ -519,6 +519,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/8Zx6dA7.png",Dossiers FBI
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
+#EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/iBlXl2T.png",Ev-tele
 https://playtv4k.live/live/EVTELE/index.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/uM1v1sd.png",Francophonie24
@@ -975,7 +977,7 @@ https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/bTR0Huw.png",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
-#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/1xERxmB.png" backup-urls="https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8|https://video11.logicahost.com.br/ozfest/ozfest/playlist.m3u8",Fajer TV 1
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/1xERxmB.png" backup-urls="https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/bM4VZDH.png",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
