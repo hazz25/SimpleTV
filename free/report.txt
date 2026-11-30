@@ -1,5 +1,5 @@
-Chaînes : 830
-  Français · Généralistes : 106
+Chaînes : 832
+  Français · Généralistes : 107
   Français · Info : 65
   Français · Sport : 9
   Français · Films & séries : 50
@@ -9,7 +9,7 @@ Chaînes : 830
   Français · Musique : 40
   Français · Religion : 39
   Français · Autres : 45
-  Arabe · Généralistes : 79
+  Arabe · Généralistes : 80
   Arabe · Info : 79
   Arabe · Sport : 20
   Arabe · Films & séries : 21

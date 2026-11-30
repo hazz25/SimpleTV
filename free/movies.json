@@ -44,6 +44,17 @@
   "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
  },
  {
+  "id": "LesLunatiques",
+  "title": "Les Lunatiques",
+  "year": "1908",
+  "plot": "The Lunatics 1908 by Segundo de Chomón",
+  "duration": "3:32",
+  "poster": "https://archive.org/services/img/LesLunatiques",
+  "url": "https://archive.org/download/LesLunatiques/SegundoDeChomnLesLunatiques1908_512kb.mp4",
+  "category": "Français · Films libres de droits",
+  "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ {
   "id": "LesKirikiAcrobatesJaponais",
   "title": "Les Kiriki Acrobates Japonais",
   "year": "1907",
@@ -55,13 +66,13 @@
   "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
  },
  {
-  "id": "LesLunatiques",
-  "title": "Les Lunatiques",
+  "id": "LesPapillonsJaponais",
+  "title": "Les Papillons Japonais",
   "year": "1908",
-  "plot": "The Lunatics 1908 by Segundo de Chomón",
-  "duration": "3:32",
-  "poster": "https://archive.org/services/img/LesLunatiques",
-  "url": "https://archive.org/download/LesLunatiques/SegundoDeChomnLesLunatiques1908_512kb.mp4",
+  "plot": "Japanese Butterflies by Segundo de Chomón",
+  "duration": "4:08",
+  "poster": "https://archive.org/services/img/LesPapillonsJaponais",
+  "url": "https://archive.org/download/LesPapillonsJaponais/SegundoDeChomnLesPapillonsJaponais1908_512kb.mp4",
   "category": "Français · Films libres de droits",
   "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
  },
@@ -75,17 +86,6 @@
   "url": "https://archive.org/download/LeCake-walkInfernal/1903GeorgesMlisLeCake-walkInfernal.mp4",
   "category": "Français · Films libres de droits",
   "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
- },
- {
-  "id": "LesPapillonsJaponais",
-  "title": "Les Papillons Japonais",
-  "year": "1908",
-  "plot": "Japanese Butterflies by Segundo de Chomón",
-  "duration": "4:08",
-  "poster": "https://archive.org/services/img/LesPapillonsJaponais",
-  "url": "https://archive.org/download/LesPapillonsJaponais/SegundoDeChomnLesPapillonsJaponais1908_512kb.mp4",
-  "category": "Français · Films libres de droits",
-  "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
  },
  {
   "id": "LantiqueTolde",
@@ -121,17 +121,6 @@
   "licence": "http://creativecommons.org/publicdomain/zero/1.0/"
  },
  {
-  "id": "LaSourianteMadameBeudet",
-  "title": "La Souriante Madame Beudet",
-  "year": "1922",
-  "plot": "La Souriante Madame Beudet / The Smiling Madame Beudet Short French silent film made in 1922, directed by famed surrealist director Germaine Dulac. It is considered by many to be one of the first truly \"feminist\" films. French intertitles.",
-  "duration": "38",
-  "poster": "https://archive.org/services/img/LaSourianteMadameBeudet",
-  "url": "https://archive.org/download/LaSourianteMadameBeudet/LaSourianteMadameBeudet.mp4",
-  "category": "Français · Films libres de droits",
-  "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
- },
- {
   "id": "SymphonieBizarre",
   "title": "Symphonie Bizarre",
   "year": "1909",
@@ -139,6 +128,17 @@
   "duration": "0:53",
   "poster": "https://archive.org/services/img/SymphonieBizarre",
   "url": "https://archive.org/download/SymphonieBizarre/1909SegundoDeChomon-SymphonieBizarrebizzareSymphonyFragment.mp4",
+  "category": "Français · Films libres de droits",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
+ },
+ {
+  "id": "LaSourianteMadameBeudet",
+  "title": "La Souriante Madame Beudet",
+  "year": "1922",
+  "plot": "La Souriante Madame Beudet / The Smiling Madame Beudet Short French silent film made in 1922, directed by famed surrealist director Germaine Dulac. It is considered by many to be one of the first truly \"feminist\" films. French intertitles.",
+  "duration": "38",
+  "poster": "https://archive.org/services/img/LaSourianteMadameBeudet",
+  "url": "https://archive.org/download/LaSourianteMadameBeudet/LaSourianteMadameBeudet.mp4",
   "category": "Français · Films libres de droits",
   "licence": "http://creativecommons.org/publicdomain/mark/1.0/"
  },
