@@ -73,6 +73,8 @@ http://145.239.5.177/305/index.m3u8
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/5cFLWKO.png" http-referrer="https://liveghanatv.com/",GTV
 https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8
+#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/oIe98p4.png",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/FgKJiHZ.png",Kalac TV
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/EfX3HNG.png",KassouaTV
@@ -519,6 +521,8 @@ https://goccn.cloud/hls/amanitv/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/9UmR6cs.png",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+#EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/FlbLRC4.png",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/8Zx6dA7.png",Dossiers FBI
 https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.ibb.co/2yCGTLP/download-65.jpg",Dream Channel
@@ -979,7 +983,7 @@ https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/bTR0Huw.png",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
-#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/1xERxmB.png" backup-urls="https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8",Fajer TV 1
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/1xERxmB.png",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/bM4VZDH.png",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
@@ -1151,7 +1155,7 @@ https://live-news.asharq.com/asharq.m3u8
 https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Info" tvg-logo="https://i.imgur.com/ScyTG6P.png" backup-urls="https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8|https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8",BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/mobile_wifi_main_hd_abr_v2.m3u8
-#EXTINF:-1 group-title="Arabe · Info" tvg-logo="https://i.imgur.com/fMsJYzl.png" backup-urls="https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8|https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8|https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",CGTN العربية
+#EXTINF:-1 group-title="Arabe · Info" tvg-logo="https://i.imgur.com/fMsJYzl.png" backup-urls="https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8|https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",CGTN العربية
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Info" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png",Channel 8 Kurdish
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
@@ -1347,6 +1351,8 @@ https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
 #EXTINF:-1 group-title="Arabe · Découverte" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/60/Baynounah_tv_2023.png",Baynounah TV
 https://vo-live.cdb.cdn.orange.com/Content/Channel/Baynounah/HLS/index.m3u8
+#EXTINF:-1 group-title="Arabe · Découverte" tvg-logo="https://i.imgur.com/Erol9gj.png",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 group-title="Arabe · Découverte" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Découverte" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png",Karbala Documentary
