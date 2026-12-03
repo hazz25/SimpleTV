@@ -1,19 +1,19 @@
-Chaînes : 835
-  Français · Généralistes : 108
-  Français · Info : 65
+Chaînes : 840
+  Français · Généralistes : 110
+  Français · Info : 64
   Français · Sport : 9
-  Français · Films & séries : 50
+  Français · Films & séries : 51
   Français · Jeunesse : 23
   Français · Découverte : 29
-  Français · Divertissement : 50
-  Français · Musique : 40
+  Français · Divertissement : 51
+  Français · Musique : 41
   Français · Religion : 39
   Français · Autres : 45
   Arabe · Généralistes : 80
   Arabe · Info : 79
   Arabe · Sport : 20
   Arabe · Films & séries : 21
-  Arabe · Jeunesse : 12
+  Arabe · Jeunesse : 13
   Arabe · Découverte : 15
   Arabe · Divertissement : 7
   Arabe · Musique : 27
