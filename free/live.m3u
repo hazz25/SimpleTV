@@ -57,6 +57,8 @@ http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
 https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/rGbTvtZ.png",DRTV International
 https://vps122407.serveur-vps.net/hls/drtv.m3u8
+#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/33rf7KV.png",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/4ClnG0x.png",Eden TV
 https://rtmp.edentv.bj/hls/stream.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/sBsAHqb.jpeg",Espoir TV
@@ -285,6 +287,8 @@ https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 group-title="Français · Info" tvg-logo="https://i.imgur.com/7V012zQ.png",EBS Plus
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
+#EXTINF:-1 group-title="Français · Info" tvg-logo="https://i.imgur.com/C0TCA1s.png",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 #EXTINF:-1 group-title="Français · Info" tvg-logo="https://i.imgur.com/5A0Wnrv.png" backup-urls="https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8|https://jmp2.uk/plu-60d35bcaf1ff4a00078af0a6.m3u8",Euronews French
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="Français · Info" tvg-logo="https://i.ibb.co/rGqB5FcH/Europe1-TV.png",Europe 1 TV
@@ -571,8 +575,6 @@ https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 #EXTINF:-1 group-title="Français · Découverte" tvg-logo="https://i.imgur.com/43at4M2.png",Zylo Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/k0DCMTL.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",13eme Rue
-http://192.99.186.30/stream/251/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/500px-Logo_6ter_2016.svg.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",6ter
 http://145.239.5.177/314/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/9C7UsOe.png",AB1
@@ -981,6 +983,8 @@ https://stream.cisk.tech/drpal/index.m3u8
 https://dmisxthvll.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/UMmbyHv.png",Dubai TV International
 http://185.9.2.18/chid_139/index.m3u8
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/7c1JjCd.png",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/gNr2V14.png" backup-urls="https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR|https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/kgkrD3V.png",El Watania 2
