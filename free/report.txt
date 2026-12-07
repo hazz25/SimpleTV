@@ -1,5 +1,5 @@
-Chaînes : 843
-  Français · Généralistes : 111
+Chaînes : 842
+  Français · Généralistes : 110
   Français · Info : 65
   Français · Sport : 9
   Français · Films & séries : 51
