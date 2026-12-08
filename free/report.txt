@@ -1,6 +1,6 @@
 Chaînes : 842
-  Français · Généralistes : 110
-  Français · Info : 65
+  Français · Généralistes : 109
+  Français · Info : 66
   Français · Sport : 9
   Français · Films & séries : 51
   Français · Jeunesse : 23
