@@ -173,11 +173,11 @@ http://69.64.57.208/tm1/playlist.m3u8
 http://151.80.18.177:86/TMC/index.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/8nvCXzt.png",TNH
 https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
-#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/zaJDEOv.png",TV Alsace
+#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/zaJDEOv.png" backup-urls="https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",TV Alsace
 http://194.163.157.137:8080/hls/radioalsace.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/330px-TVMonaco_2023.svg.png",TV Monaco
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
-#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/4esQG8H.png",TV Mulhouse
+#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/4esQG8H.png" backup-urls="https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",TV Mulhouse
 http://194.163.157.137:8080/hls/radiomulhouse.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/VEb631f.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",TV2
 http://185.9.2.18/chid_347/index.m3u8
@@ -595,8 +595,6 @@ https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 http://145.239.5.177/361/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/uFEIBtB.png" backup-urls="https://live20.bozztv.com/akamaissh101/ssh101/d3tvnet/playlist.m3u8",D3 TV
 https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
-#EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Discovery Channel
-http://192.99.186.30/stream/68/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/fBc9JSM.png",EVI TV
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/FTV_HD.png" backup-urls="https://fta.ektv.in/live/332/master.m3u8|https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8|https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",FashionTV
@@ -645,8 +643,6 @@ http://145.239.5.177/333/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/vNCVLuO.png",RTNB Divertissement
 https://tv2-stream.rtnb.bi/hls/master.m3u8
-#EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",SciFi
-http://192.99.186.30/stream/250/index.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/wQpooHw.png",SOS Docteur TV
 https://wmoy82n4y2a7-hls-live.5centscdn.com/sostv/live.stream/playlist.m3u8
 #EXTINF:-1 group-title="Français · Divertissement" tvg-logo="https://i.imgur.com/KWMP0t1.png",Tal TV
@@ -857,8 +853,8 @@ https://vdo3.pro-fhi.net:3218/stream/play.m3u8
 https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
 #EXTINF:-1 group-title="Français · Autres",Handicap TV
 https://srv.webtvmanager.fr:3697/stream/play.m3u8
-#EXTINF:-1 group-title="Français · Autres" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png" backup-urls="https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8|https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8|https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",Ici Radio-Canada Télé
-https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+#EXTINF:-1 group-title="Français · Autres" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png" backup-urls="https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8|https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8|https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",ICI Montreal
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 group-title="Français · Autres" tvg-logo="https://i.imgur.com/fVhrJHK.png",ILTV
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Français · Autres" tvg-logo="https://i.imgur.com/REN30bx.png",MDL
@@ -887,7 +883,7 @@ https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Français · Autres" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/8/83/TFX_logo_2018.svg/500px-TFX_logo_2018.svg.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8",TFX
 http://145.239.5.177/315/index.m3u8
-#EXTINF:-1 group-title="Français · Autres" tvg-logo="https://i.imgur.com/PVbVj8o.png" backup-urls="http://41.205.93.154/TIPIK/index.m3u8",Tipik
+#EXTINF:-1 group-title="Français · Autres" tvg-logo="https://i.imgur.com/PVbVj8o.png",Tipik
 http://193.111.198.85:8589/stream/mstv/rtbftipiklive26/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 group-title="Français · Autres" tvg-logo="https://i.imgur.com/fVVKpmk.png",TiVi5 Monde
 https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
