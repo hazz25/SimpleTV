@@ -1,16 +1,16 @@
-Chaînes : 842
+Chaînes : 847
   Français · Généralistes : 109
   Français · Info : 66
-  Français · Sport : 9
-  Français · Films & séries : 51
+  Français · Sport : 10
+  Français · Films & séries : 52
   Français · Jeunesse : 23
   Français · Découverte : 29
-  Français · Divertissement : 48
-  Français · Musique : 41
+  Français · Divertissement : 49
+  Français · Musique : 42
   Français · Religion : 40
-  Français · Autres : 46
+  Français · Autres : 45
   Arabe · Généralistes : 81
-  Arabe · Info : 79
+  Arabe · Info : 81
   Arabe · Sport : 20
   Arabe · Films & séries : 21
   Arabe · Jeunesse : 13
@@ -19,6 +19,6 @@ Chaînes : 842
   Arabe · Musique : 27
   Arabe · Religion : 67
   Arabe · Autres : 50
-  présentes dans les deux sources : 88
+  présentes dans les deux sources : 87
 Films libres de droits : 30
   Français · Films libres de droits : 30
