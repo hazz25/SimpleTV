@@ -1,4 +1,4 @@
-Chaînes : 855
+Chaînes : 860
   Français · Généralistes : 109
   Français · Info : 66
   Français · Sport : 10
@@ -13,12 +13,12 @@ Chaînes : 855
   Arabe · Info : 81
   Arabe · Sport : 20
   Arabe · Films & séries : 22
-  Arabe · Jeunesse : 13
+  Arabe · Jeunesse : 17
   Arabe · Découverte : 15
-  Arabe · Divertissement : 9
+  Arabe · Divertissement : 10
   Arabe · Musique : 27
   Arabe · Religion : 68
   Arabe · Autres : 50
   présentes dans les deux sources : 88
-Films libres de droits : 30
-  Français · Films libres de droits : 30
+Films libres de droits : 27
+  Français · Films libres de droits : 27
