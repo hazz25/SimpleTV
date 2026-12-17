@@ -1,20 +1,20 @@
-Chaînes : 879
+Chaînes : 888
   Français · Généralistes : 109
   Français · Info : 66
   Français · Sport : 10
   Français · Films & séries : 53
   Français · Jeunesse : 24
   Français · Découverte : 28
-  Français · Divertissement : 49
+  Français · Divertissement : 50
   Français · Musique : 42
   Français · Religion : 41
   Français · Autres : 45
   Arabe · Généralistes : 86
-  Arabe · Info : 81
-  Arabe · Sport : 28
+  Arabe · Info : 84
+  Arabe · Sport : 32
   Arabe · Films & séries : 26
   Arabe · Jeunesse : 19
-  Arabe · Découverte : 17
+  Arabe · Découverte : 18
   Arabe · Divertissement : 11
   Arabe · Musique : 27
   Arabe · Religion : 68
