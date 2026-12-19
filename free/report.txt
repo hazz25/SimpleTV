@@ -1,15 +1,15 @@
-Chaînes : 899
-  Français · Généralistes : 109
+Chaînes : 903
+  Français · Généralistes : 113
   Français · Info : 66
   Français · Sport : 10
   Français · Films & séries : 54
-  Français · Jeunesse : 24
-  Français · Découverte : 28
+  Français · Jeunesse : 25
+  Français · Découverte : 29
   Français · Divertissement : 50
   Français · Musique : 42
   Français · Religion : 41
-  Français · Autres : 45
-  Arabe · Généralistes : 88
+  Français · Autres : 40
+  Arabe · Généralistes : 90
   Arabe · Info : 87
   Arabe · Sport : 33
   Arabe · Films & séries : 27
@@ -18,7 +18,7 @@ Chaînes : 899
   Arabe · Divertissement : 13
   Arabe · Musique : 27
   Arabe · Religion : 68
-  Arabe · Autres : 50
+  Arabe · Autres : 51
   présentes dans les deux sources : 93
 Films libres de droits : 30
   Français · Films libres de droits : 30
