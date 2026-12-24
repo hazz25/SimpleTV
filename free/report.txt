@@ -1,4 +1,4 @@
-Chaînes : 930
+Chaînes : 929
   Français · Généralistes : 116
   Français · Info : 67
   Français · Sport : 10
@@ -7,7 +7,7 @@ Chaînes : 930
   Français · Découverte : 29
   Français · Divertissement : 50
   Français · Musique : 41
-  Français · Religion : 41
+  Français · Religion : 40
   Français · Autres : 44
   Arabe · Généralistes : 97
   Arabe · Info : 88

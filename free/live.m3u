@@ -813,8 +813,6 @@ https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 group-title="Français · Religion" tvg-logo="https://i.imgur.com/e36BNNK.jpg",Dynamic Gospel TV
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8
-#EXTINF:-1 group-title="Français · Religion" tvg-logo="https://i.imgur.com/mgabVFd.png",Ecclesia TV
-https://video1.getstreamhosting.com:1936/8294/8294/playlist.m3u8
 #EXTINF:-1 group-title="Français · Religion" tvg-logo="https://i.imgur.com/nc9QBnD.png",Esaie 45 Tele
 https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
 #EXTINF:-1 group-title="Français · Religion" tvg-logo="https://i.imgur.com/v8TiqhH.png",Evandis Gospel TV
@@ -1021,7 +1019,7 @@ https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playl
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/5l7kw0b.png" backup-urls="https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8|http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
-#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/Asu5pE9.png" backup-urls="http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8|http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8|http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",Arirang TV
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/Asu5pE9.png" backup-urls="http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8|http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8|http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",Arirang TV World
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/kmfRNVy.png",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
