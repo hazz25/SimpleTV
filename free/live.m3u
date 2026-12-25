@@ -523,6 +523,8 @@ http://41.205.93.154/BOOMERANG/index.m3u8
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 group-title="Français · Jeunesse" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512",Detective Conan France
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 group-title="Français · Jeunesse" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",Disney Channel
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
 #EXTINF:-1 group-title="Français · Jeunesse" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",France 4
 http://176.65.146.100:8047/play/a074/index.m3u8
 #EXTINF:-1 group-title="Français · Jeunesse" tvg-logo="https://i.imgur.com/lA9UFMG.png",Gong
@@ -989,6 +991,10 @@ https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/CfxR8o3.png" backup-urls="https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8",Al Jadeed
 http://185.9.2.18/chid_391/mono.m3u8
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/xa7RK5p.png",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/5GVcS8t.png",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/7GaahYh.png",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/wTeOM2J.png",Al Masriyah
@@ -1023,6 +1029,8 @@ https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/kmfRNVy.png",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/RvfNxIw.png",Bahia TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/t6Lmntr.png" backup-urls="http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/LTD0jIm.png" backup-urls="http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",Bahrain TV
@@ -1125,8 +1133,6 @@ http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
 https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/42noysO.png",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/WX80rty.png",Roya TV
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/bF6I3N1.jpg",Sama Dubai
 https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/9JSQglj.png" backup-urls="https://m3u8-byte.alwaysdata.net/live/1.m3u8",SBC Saudi Arabia
@@ -1147,6 +1153,8 @@ http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/3VTZ1QC.png",Telvza TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+#EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/gMnn6PD.png",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 group-title="Arabe · Généralistes" tvg-logo="https://i.imgur.com/f9pL2NE.png" http-referrer="https://alwasat.ly/",Wasat TV
