@@ -1,5 +1,5 @@
-Chaînes : 933
-  Français · Généralistes : 116
+Chaînes : 935
+  Français · Généralistes : 117
   Français · Info : 67
   Français · Sport : 10
   Français · Films & séries : 59
@@ -17,7 +17,7 @@ Chaînes : 933
   Arabe · Découverte : 18
   Arabe · Divertissement : 16
   Arabe · Musique : 27
-  Arabe · Religion : 68
+  Arabe · Religion : 69
   Arabe · Autres : 51
   présentes dans les deux sources : 98
 Films libres de droits : 30

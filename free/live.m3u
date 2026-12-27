@@ -101,6 +101,8 @@ https://live.matele.be/hls/live.m3u8
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/yJehCQM.png",Mikuba TV
 http://51.254.199.122:8080/MIKUBATV/index.m3u8
+#EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/66CJtdz.png",Nessma El Jadida
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/SdVrpzY.png",NETALKOLE TV
 https://watch.haitilive.net/naktvhd/index.m3u8
 #EXTINF:-1 group-title="Français · Généralistes" tvg-logo="https://i.imgur.com/BJgNq21.png" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",Nouvelle Caledonie 1ere
@@ -1465,7 +1467,7 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
 #EXTINF:-1 group-title="Arabe · Films & séries" tvg-logo="https://i.imgur.com/ZxknutA.png" backup-urls="http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8",Zee Aflam
 https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
-#EXTINF:-1 group-title="Arabe · Films & séries" tvg-logo="https://i.imgur.com/OLuCox7.png",Zee Alwan
+#EXTINF:-1 group-title="Arabe · Films & séries" tvg-logo="https://i.imgur.com/OLuCox7.png" backup-urls="http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8|http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8",Zee Alwan
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Jeunesse" tvg-logo="https://i.imgur.com/8FILgXT.jpeg" backup-urls="https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",Al-Souriya TV
 http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8
@@ -1635,6 +1637,8 @@ https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 group-title="Arabe · Religion" tvg-logo="https://i.imgur.com/EK75DMJ.png" backup-urls="http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8",Al Horreya TV
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
+#EXTINF:-1 group-title="Arabe · Religion" tvg-logo="https://i.imgur.com/Hkdwoe8.png",Al Insen TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
 #EXTINF:-1 group-title="Arabe · Religion" tvg-logo="https://i.imgur.com/QFnztgo.png",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 #EXTINF:-1 group-title="Arabe · Religion" tvg-logo="https://i.imgur.com/A2fJysM.png" backup-urls="https://m3u8-byte.alwaysdata.net/live/7.m3u8|http://m.live.net.sa:1935/live/quran/gmswf.m3u8|http://m.live.net.sa:1935/live/quran/playlist.m3u8",Al Quran Al Kareem TV
