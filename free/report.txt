@@ -1,24 +1,24 @@
-Chaînes : 935
-  Français · Généralistes : 117
-  Français · Info : 67
+Chaînes : 848
+  Français · Généralistes : 113
+  Français · Info : 65
   Français · Sport : 10
-  Français · Films & séries : 59
-  Français · Jeunesse : 28
-  Français · Découverte : 29
-  Français · Divertissement : 50
-  Français · Musique : 41
+  Français · Films & séries : 54
+  Français · Jeunesse : 24
+  Français · Découverte : 27
+  Français · Divertissement : 49
+  Français · Musique : 40
   Français · Religion : 40
-  Français · Autres : 44
-  Arabe · Généralistes : 100
-  Arabe · Info : 88
-  Arabe · Sport : 33
-  Arabe · Films & séries : 29
-  Arabe · Jeunesse : 19
-  Arabe · Découverte : 18
-  Arabe · Divertissement : 16
+  Français · Autres : 40
+  Arabe · Généralistes : 80
+  Arabe · Info : 80
+  Arabe · Sport : 24
+  Arabe · Films & séries : 23
+  Arabe · Jeunesse : 15
+  Arabe · Découverte : 15
+  Arabe · Divertissement : 7
   Arabe · Musique : 27
-  Arabe · Religion : 69
-  Arabe · Autres : 51
-  présentes dans les deux sources : 98
+  Arabe · Religion : 67
+  Arabe · Autres : 48
+  présentes dans les deux sources : 93
 Films libres de droits : 30
   Français · Films libres de droits : 30
