@@ -1,4 +1,4 @@
-Chaînes : 849
+Chaînes : 850
   Français · Généralistes : 113
   Français · Info : 65
   Français · Sport : 10
@@ -16,7 +16,7 @@ Chaînes : 849
   Arabe · Jeunesse : 15
   Arabe · Découverte : 15
   Arabe · Divertissement : 7
-  Arabe · Musique : 27
+  Arabe · Musique : 28
   Arabe · Religion : 68
   Arabe · Autres : 48
   présentes dans les deux sources : 93
